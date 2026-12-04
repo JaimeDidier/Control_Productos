@@ -3,36 +3,38 @@
 Programa de consola escrito en Java para administrar un inventario sencillo. Permite registrar y consultar productos, buscarlos por código, modificar sus datos, agregar existencias y calcular el valor total del inventario.
 
 ## Requisitos
-
 - JDK instalado (incluye `javac` y `java`).
 - Visual Studio Code con la carpeta del proyecto abierta.
 
-## Estructura
+## Estructura del proyecto
 
 ```text
-.
+Control_Productos/
 ├── src/
 │   ├── Principal.java
 │   └── Producto.java
-└── out/
+└── README.md
 ```
 
-`Principal` contiene el menú y las operaciones del programa. `Producto` representa cada producto, valida sus datos y proporciona métodos para calcular el valor del inventario y agregar existencias. Los archivos compilados se guardan en `out`.
+`Principal` contiene el menú y las operaciones del programa. `Producto` representa cada producto, valida sus datos y proporciona métodos para calcular el valor del inventario y agregar existencias.
 
 ## Ejecutar desde Visual Studio Code
 
-1. Abre en Visual Studio Code la carpeta que contiene `src` y `out`.
+1. Descarga el repositorio y abre la carpeta del proyecto en Visual Studio Code.
 2. Abre la terminal integrada con **Terminal > Nueva terminal**.
-3. En la terminal PowerShell, compila y ejecuta el programa desde la carpeta raíz:
+3. Ejecuta los siguientes comandos en PowerShell desde la carpeta principal:
 
 ```powershell
+mkdir out
 javac -encoding UTF-8 -d out src\Producto.java src\Principal.java
 java -cp out Principal
 ```
 
-La primera línea compila las clases y guarda los archivos `.class` en `out`. La segunda inicia el programa en esa misma terminal; escribe el número de una opción del menú y presiona Enter.
+La primera línea crea la carpeta `out` en tu computadora. La segunda compila las clases Java y guarda los archivos `.class` en dicha carpeta. La tercera ejecuta el programa.
 
-En cada inicio se cargan dos productos de ejemplo:
+## Productos de ejemplo
+
+En cada inicio se cargan dos productos:
 
 | Código | Nombre | Categoría | Precio | Existencias |
 |---:|---|---|---:|---:|
